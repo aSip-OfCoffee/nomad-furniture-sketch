@@ -1,0 +1,6 @@
+import {mkdirSync,readFileSync,writeFileSync} from 'node:fs';
+// Publish only the storefront. Server code, order records and workshop packs are not web assets.
+mkdirSync('dist',{recursive:true});
+const source=readFileSync('index.html','utf8');
+writeFileSync('dist/index.html',source.replace('const SHOP_API_BASE = "";','const SHOP_API_BASE = "/.netlify/functions";'));
+console.log('Storefront prepared for Netlify. Secrets remain in server environment variables.');

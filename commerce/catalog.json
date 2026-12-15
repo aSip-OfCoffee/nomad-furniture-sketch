@@ -1,0 +1,7 @@
+[
+  {"sku":"kopa-mini-150","name":"Mini Box","kind":"box","width":150,"height":150,"depth":150,"thickness":18,"revision":"P01","releaseApproved":false,"currency":"eur"},
+  {"sku":"kopa-record-380","name":"Record Cube","kind":"box","width":380,"height":380,"depth":380,"thickness":18,"revision":"P01","releaseApproved":false,"currency":"eur"},
+  {"sku":"kopa-long-600","name":"Long Box","kind":"box","width":600,"height":300,"depth":300,"thickness":18,"revision":"P01","releaseApproved":false,"currency":"eur"},
+  {"sku":"kopa-display-450","name":"Display Cube","kind":"box","width":450,"height":450,"depth":450,"thickness":18,"revision":"P01","releaseApproved":false,"currency":"eur"},
+  {"sku":"kopa-table-600","name":"Cross Table","kind":"table","diameter":600,"height":450,"legWidth":500,"thickness":18,"slotClearance":0.2,"revision":"P01","releaseApproved":false,"currency":"eur"}
+]
