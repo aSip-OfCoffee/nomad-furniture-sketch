@@ -1,1 +1,1 @@
-{"name":"kopa-furniture","private":true,"type":"module","scripts":{"test":"node --test commerce/*.test.mjs","build":"node commerce/build.mjs","drawings":"node commerce/drawings.mjs manufacturing/prototypes"},"dependencies":{"@netlify/blobs":"11.1.7"},"engines":{"node":">=22"}}
+{"name":"kopa-furniture","private":true,"type":"module","scripts":{"test":"node --test commerce/*.test.mjs","build":"node commerce/build.mjs","drawings":"node commerce/drawings.mjs manufacturing/prototypes"},"dependencies":{"@netlify/blobs":"11.1.7","stripe":"23.2.0"},"engines":{"node":">=22"}}
