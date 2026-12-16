@@ -1,9 +1,10 @@
 import { createHash } from 'node:crypto';
-import { readFileSync, mkdirSync, writeFileSync } from 'node:fs';
+import { mkdirSync, writeFileSync } from 'node:fs';
 import { fileURLToPath } from 'node:url';
 import path from 'node:path';
 
-export const catalog = JSON.parse(readFileSync(new URL('./catalog.json', import.meta.url), 'utf8'));
+import productCatalog from './catalog.json' with { type: 'json' };
+export const catalog = productCatalog;
 const rectangle = (w,h) => [[0,0],[w,0],[w,h],[0,h]];
 const n = v => Math.round(v*1000)/1000;
 const esc = s => String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
